@@ -1,0 +1,44 @@
+# ============================================
+# .gitignore — فایل‌های ignore شده
+# ============================================
+
+# --- سیستم‌عامل ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- ادیتورها ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- فایل‌های موقت ---
+*.tmp
+*.temp
+*.log
+
+# --- Node (اگه بعداً ابزار JS اضافه شد) ---
+node_modules/
+npm-debug.log*
+
+# --- Python (اگه بعداً کد Python اضافه شد) ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# --- خروجی‌های تولیدی ---
+dist/
+build/
+out/
+
+# --- فایل‌های شخصی ---
+*.private
+*.secret
+.env
+
+# --- کش ابزارها ---
+.cache/
