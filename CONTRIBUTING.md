@@ -21,20 +21,19 @@
 ## 📂 ساختار هر فصل
 
 هر فصل **دقیقاً** این ساختار رو داره:
-
-```
 XX-chapter-name/
-├── README.md              ← معرفی فصل + چک‌لیست
-├── notes.md               ← یادداشت‌های آموزشی
+├── README.md ← معرفی فصل + چک‌لیست
+├── notes.md ← یادداشت‌های آموزشی
 ├── examples/
-│   ├── README.md          ← توضیح مثال‌ها
-│   └── examples.md        ← مثال‌های شبه‌کد + فلوچارت + جدول ردیابی
+│ ├── README.md ← توضیح مثال‌ها
+│ └── examples.md ← مثال‌های شبه‌کد + فلوچارت + جدول ردیابی
 └── exercises/
-    ├── README.md          ← توضیح تمرین‌ها
-    ├── level-1-basic.md   ← 🟢 پایه
-    ├── level-2-intermediate.md  ← 🟡 متوسط
-    └── level-3-challenge.md     ← 🔴 چالشی
-```
+├── README.md ← توضیح تمرین‌ها
+├── level-1-basic.md ← 🟢 پایه
+├── level-2-intermediate.md ← 🟡 متوسط
+└── level-3-challenge.md ← 🔴 چالشی
+
+text
 
 **استثنا:** فصل‌های `18` و `19` (تکمیلی/اختیاری) پوشه `exercises/` ندارن.
 
